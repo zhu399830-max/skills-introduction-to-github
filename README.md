@@ -35,3 +35,6 @@
 
 &copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
+
+## My First Codespace
+I edited this README in my first GitHub Codespace during Global Hack Week: Open Source Week (December 2026).
